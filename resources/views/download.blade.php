@@ -1,0 +1,3 @@
+<div>
+    Downloading video from URL: {{ $url }} ...
+</div>
